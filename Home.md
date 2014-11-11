@@ -11,3 +11,8 @@
 
 
 ***
+## 11/11
+### Microsoft Azure (旧: Windows Azure) 自習書シリーズ - 概要編
+* http://msdn.microsoft.com/ja-jp/windowsazure/dn636908.aspx
+
+***
