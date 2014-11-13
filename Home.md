@@ -16,3 +16,15 @@
 * http://msdn.microsoft.com/ja-jp/windowsazure/dn636908.aspx
 
 ***
+## 11/13
+* http://www.slideshare.net/kawada_hiroshi/html-40678123
+* ( ˘ω˘)☝
+* DOM遅い
+
+1．DOMのレイアウトプロパティへのアクセス
+2. offsetTop、offsetLeft、offsetWidth、offsetHeight
+3. scrollTop、scrollLeft、scrollWidth、scrollHeight
+4. clientTop、clientLeft、clientWidth、clientHeight
+5. getComputedStyle()
+6. DOMのスタイルプロパティへのアクセスや変更全般
+7. DOMツリーへのアクセスや操作
