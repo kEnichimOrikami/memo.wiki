@@ -28,3 +28,12 @@
 5. getComputedStyle()
 6. DOMのスタイルプロパティへのアクセスや変更全般
 7. DOMツリーへのアクセスや操作
+
+***
+## 11/17
+* システムテスト自動化 標準ガイド (CodeZine BOOKS) amazon http://www.amazon.co.jp/dp/4798139211
+* ジェフリー・ムーアの『キャズム』を今更ながら読んでみた。
+* http://books.google.co.jp/books?id=dN7sHmL5wgUC&printsec=frontcover&dq=%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E5%8F%96%E5%BC%95%E3%81%AE%E5%A5%91%E7%B4%84%E3%83%8F%E3%83%B3%E3%83%89%E3%83%96%E3%83%83%E3%82%AF&hl=ja&sa=X&ei=1VtpVIrEBI-gugT1nIHwAw&ved=0CDUQ6AEwAQ#v=onepage&q&f=false
+* https://www.google.co.jp/search?q=%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E5%8F%96%E5%BC%95%E3%81%AE%E5%A5%91%E7%B4%84%E3%83%8F%E3%83%B3%E3%83%89%E3%83%96%E3%83%83%E3%82%AF&btnG=%E6%9B%B8%E7%B1%8D%E3%81%AE%E6%A4%9C%E7%B4%A2&tbm=bks&tbo=1&hl=ja&gws_rd=ssl
+* http://www.amazon.co.jp/dp/4320024915/
+* http://www.meti.go.jp/policy/it_policy/keiyaku/
