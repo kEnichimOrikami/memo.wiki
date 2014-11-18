@@ -37,3 +37,7 @@
 * https://www.google.co.jp/search?q=%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E5%8F%96%E5%BC%95%E3%81%AE%E5%A5%91%E7%B4%84%E3%83%8F%E3%83%B3%E3%83%89%E3%83%96%E3%83%83%E3%82%AF&btnG=%E6%9B%B8%E7%B1%8D%E3%81%AE%E6%A4%9C%E7%B4%A2&tbm=bks&tbo=1&hl=ja&gws_rd=ssl
 * http://www.amazon.co.jp/dp/4320024915/
 * http://www.meti.go.jp/policy/it_policy/keiyaku/
+
+***
+## 11/18
+* レガシーコード改善勉強会　開催レポート http://techblog.yahoo.co.jp/event/wewlcjp/
