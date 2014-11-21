@@ -41,3 +41,8 @@
 ***
 ## 11/18
 * レガシーコード改善勉強会　開催レポート http://techblog.yahoo.co.jp/event/wewlcjp/
+
+***
+## 11/21
+* 第一回Apache Cordova勉強会で「Cordovaで作るHTML5ハイブリッドアプリ 〜開発ベストプラクティスを学ぶ〜」という題で発表しました http://blog.asial.co.jp/1331?category_id=14
+* 
