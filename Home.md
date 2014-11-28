@@ -45,4 +45,7 @@
 ***
 ## 11/21
 * 第一回Apache Cordova勉強会で「Cordovaで作るHTML5ハイブリッドアプリ 〜開発ベストプラクティスを学ぶ〜」という題で発表しました http://blog.asial.co.jp/1331?category_id=14
-* 
+
+***
+## 11/28
+* なぜAngularJSを薦めるのか ー 個人的な思い http://blog.mitsuruog.info/2014/11/angularjs.html
