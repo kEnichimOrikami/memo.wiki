@@ -49,3 +49,7 @@
 ***
 ## 11/28
 * なぜAngularJSを薦めるのか ー 個人的な思い http://blog.mitsuruog.info/2014/11/angularjs.html
+
+***
+## 12/08
+* これは便利！アイコン型WebフォントのCDN「Font Awesome」http://weboook.blog22.fc2.com/blog-entry-388.html
