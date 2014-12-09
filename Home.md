@@ -53,3 +53,7 @@
 ***
 ## 12/08
 * これは便利！アイコン型WebフォントのCDN「Font Awesome」http://weboook.blog22.fc2.com/blog-entry-388.html
+
+***
+## 12/09
+* JSおくのほそ道 #000 [IndexPage] http://qiita.com/setzz/items/ad9a9c99a4fda041a563
