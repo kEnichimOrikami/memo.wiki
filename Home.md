@@ -57,3 +57,9 @@
 ***
 ## 12/09
 * JSおくのほそ道 #000 [IndexPage] http://qiita.com/setzz/items/ad9a9c99a4fda041a563
+
+***
+## 12/15
+* Webアクセシビリティの重要性が加速する！「アクセシビリティやるぞ！祭り」詳細レポート http://html5experts.jp/shumpei-shiraishi/11717/
+* The Architecture of Open Source Applications 日本語訳 https://github.com/m-takagi/aosa-ja
+* 安全なWebサイト設計の注意点 http://www.soi.wide.ad.jp/class/20030011/slides/10/
