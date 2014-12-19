@@ -63,3 +63,7 @@
 * Webアクセシビリティの重要性が加速する！「アクセシビリティやるぞ！祭り」詳細レポート http://html5experts.jp/shumpei-shiraishi/11717/
 * The Architecture of Open Source Applications 日本語訳 https://github.com/m-takagi/aosa-ja
 * 安全なWebサイト設計の注意点 http://www.soi.wide.ad.jp/class/20030011/slides/10/
+
+***
+## 12/19
+* jQuery の挙動を解読する（32）：jQuery.clean() メソッド解読──jQuery解読(49) http://hkom.blog1.fc2.com/blog-entry-702.html
