@@ -67,3 +67,10 @@
 ***
 ## 12/19
 * jQuery の挙動を解読する（32）：jQuery.clean() メソッド解読──jQuery解読(49) http://hkom.blog1.fc2.com/blog-entry-702.html
+
+***
+## 12/25
+* 時間軸でのユーザーエクスペリエンス 〜予期的UX編〜 http://www.standardinc.jp/reflection/article/prospective-user-experience/
+* UX白書 hhttp://site.hcdvalue.org/docs
+* 【javaScript】ajaxがうまくいかない、使い方が分からない...実践的な開発上の2つの注意点【jQuery】 http://www.standardinc.jp/reflection/article/prospective-user-experience/
+* jQueryでスマートフォンとタブレットでviewportを切り替える実験（iPhone6 Plus対応） http://black-flag.net/jquery/20141216-5474.html
