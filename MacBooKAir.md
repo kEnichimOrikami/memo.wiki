@@ -67,3 +67,20 @@
 
     sudo chown -R ${USER} /usr/local
 
+#### nodeインストール(npm)
+
+    MacbookAIr-2:local crash$ brew install node
+    ==> Downloading https://downloads.sf.net/project/machomebrew/Bottles/node-0.10.3
+    ######################################################################## 100.0%
+    ==> Pouring node-0.10.35.yosemite.bottle.tar.gz
+    ==> Caveats
+    If you update npm itself, do NOT use the npm update command.
+    The upstream-recommended way to update npm is:
+      npm install -g npm@latest
+    ==> make uninstall
+    ==> make install
+    ==> Summary
+    🍺  /usr/local/Cellar/node/0.10.35: 2132 files, 22M
+    MacbookAIr-2:local crash$ node -v
+    v0.10.35
+
