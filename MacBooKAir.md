@@ -84,3 +84,14 @@
     MacbookAIr-2:local crash$ node -v
     v0.10.35
 
+#### cordovaインストール
+
+    MacbookAIr-2:local crash$ npm install cordova -g
+    npm WARN engine npm@1.3.4: wanted: {"node":">=0.6","npm":"1"} (current: {"node":"0.10.35","npm":"2.1.14"})
+    /usr/local/bin/cordova -> /usr/local/lib/node_modules/cordova/bin/cordova
+    cordova@4.1.2 /usr/local/lib/node_modules/cordova
+    ├── underscore@1.7.0
+    ├── q@1.0.1
+    ├── nopt@3.0.1 (abbrev@1.0.5)
+    └── cordova-lib@4.1.2 (osenv@0.1.0, properties-parser@0.2.3, bplist-parser@0.0.6, mime@1.2.11, semver@2.0.11, unorm@1.3.3, shelljs@0.3.0, dep-graph@1.1.0, rc@0.5.2, xcode@0.6.7, elementtree@0.1.5, npmconf@0.1.16, glob@4.0.6, d8@0.4.4, npm@1.3.4, plist@1.1.0, tar@1.0.2, request@2.47.0, cordova-js@3.7.2)
+
