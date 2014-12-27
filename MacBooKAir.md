@@ -62,3 +62,8 @@
     do shell script "wakeonlan 00:00:00:00:00:00"
 
 アプリで保存(wol.app)してログイン項目に追加する
+
+#### brewでPermission denied出た
+
+    sudo chown -R ${USER} /usr/local
+
