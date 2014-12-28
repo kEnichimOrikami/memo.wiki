@@ -1,4 +1,4 @@
-**** Yosemite USBインストールディスク作成
+#### Yosemite USBインストールディスク作成
 
     MacBook-Pro:~ crash$  sudo /Applications/Install\ OS\ X\ Yosemite.app/Contents/Resources/createinstallmedia --volume /Volumes/Yosemite --applicationpath /Applications/Install\ OS\ X\ Yosemite.app --nointeraction
 
