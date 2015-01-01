@@ -95,3 +95,12 @@
     ├── nopt@3.0.1 (abbrev@1.0.5)
     └── cordova-lib@4.1.2 (osenv@0.1.0, properties-parser@0.2.3, bplist-parser@0.0.6, mime@1.2.11, semver@2.0.11, unorm@1.3.3, shelljs@0.3.0, dep-graph@1.1.0, rc@0.5.2, xcode@0.6.7, elementtree@0.1.5, npmconf@0.1.16, glob@4.0.6, d8@0.4.4, npm@1.3.4, plist@1.1.0, tar@1.0.2, request@2.47.0, cordova-js@3.7.2)
 
+#### ios-ismインストール(cordovaコマンドがiosアプリを実行するおt機、iOSシミュレータをコマンドラインから扱うためのツール)
+
+    MacbookAIr-2:~ crash$ brew install ios-sim
+    ==> Downloading https://github.com/phonegap/ios-sim/archive/3.0.0.tar.gz
+    ######################################################################## 100.0%
+    ==> Patching
+    ==> /System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/bin/rake install
+    🍺  /usr/local/Cellar/ios-sim/3.0.0: 4 files, 96K, built in 16 seconds
+
