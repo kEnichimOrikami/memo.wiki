@@ -78,3 +78,7 @@
 ***
 ## 12/26
 * 【保存版】スマートフォンって実はセンサーの塊！ たった数行のHTML5とJSで扱えるセンサーまとめ http://ics-web.jp/lab/archives/4095
+
+***
+## 1/6
+* Selenium VBAを使って自動でブラウザーを操作してスクショをExcelに張り付けてみた http://www.atmarkit.co.jp/ait/articles/1408/21/news103.html
