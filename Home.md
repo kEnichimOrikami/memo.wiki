@@ -82,3 +82,8 @@
 ***
 ## 1/6
 * Selenium VBAを使って自動でブラウザーを操作してスクショをExcelに張り付けてみた http://www.atmarkit.co.jp/ait/articles/1408/21/news103.html
+
+***
+## 1/7
+* SAP、業務アプリ用のJavaScript製UIライブラリ「OpenUI5」を公開。レスポンシブ対応でモバイルデバイスにも http://www.publickey1.jp/blog/13/sapjavascriptuiopenui5.html
+* オラクル、モバイル用エンタープライズUIのデザインガイドラインを公開「Oracle Alta User Interface」http://www.publickey1.jp/blog/14/uioracle_alta_user_interface.html
