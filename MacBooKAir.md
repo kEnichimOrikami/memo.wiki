@@ -104,3 +104,74 @@
     ==> /System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/bin/rake install
     🍺  /usr/local/Cellar/ios-sim/3.0.0: 4 files, 96K, built in 16 seconds
 
+
+#### jenkinsインストール
+
+    MacbookAIr-2:~ crash$ brew install jenkins
+    ==> Downloading http://mirrors.jenkins-ci.org/war/1.595/jenkins.war
+    ######################################################################## 100.0%
+    ==> Patching
+    ==> Caveats
+    Note: When using launchctl the port will be 8080.
+
+    To have launchd start jenkins at login:
+        ln -sfv /usr/local/opt/jenkins/*.plist ~/Library/LaunchAgents
+    Then to load jenkins now:
+        launchctl load ~/Library/LaunchAgents/homebrew.mxcl.jenkins.plist
+    Or, if you don't want/need launchctl, you can just run:
+        jenkins
+    ==> Summary
+    🍺  /usr/local/Cellar/jenkins/1.595: 4 files, 65M, built in 4.3 minutes
+
+    jekinsをhomebrewでアップデートすると起動ファイルも更新されてしまうのでシンボリックリンクを張るのではなくコピーを ~/Library/LaunchAgents/homebrew.mxcl.jenkins.plist に置くため以下を実行する。
+
+    MacbookAIr-2:~ crash$ cp -p /usr/local/opt/jenkins/*.plist ~/Library/LaunchAgents
+
+    サーバの起動コマンドのカスタマイズ
+
+    ~/Library/LaunchAgents/homebrew.mxcl.jenkins.plist を編集し、起動時のパラメータを指定する。
+
+    起動引数: https://wiki.jenkins-ci.org/display/JENKINS/Starting+and+Accessing+Jenkins
+
+    変更例
+
+    ~/Library/LaunchAgents/homebrew.mxcl.jenkins.plist
+    <?xml version="1.0" encoding="UTF-8"?>
+    <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+    <plist version="1.0">
+      <dict>
+        <key>Label</key>
+        <string>homebrew.mxcl.jenkins</string>
+        <key>ProgramArguments</key>
+        <array>
+          <string>/usr/bin/java</string>
+          <string>-Xms512m</string>
+          <string>-Xmx1024m</string>
+          <string>-XX:MaxPermSize=128m</string>
+          <string>-Dfile.encoding=utf-8</string>
+          <string>-jar</string>
+          <string>/usr/local/opt/jenkins/libexec/jenkins.war</string>
+          <string>--httpListenAddress=127.0.0.1</string>
+          <string>--httpPort=5959</string>
+        </array>
+        <key>RunAtLoad</key>
+        <true/>
+      </dict>
+    </plist>
+
+    自動起動の設定
+
+    以下を実行しておく。
+
+    launchctl load ~/Library/LaunchAgents/homebrew.mxcl.jenkins.plist
+
+    自動起動の解除
+
+    launchctl unload ~/Library/LaunchAgents/homebrew.mxcl.jenkins.plist
+    launchctlで再起動したり
+
+    自動起動が設定済みであれば以下のコマンドを利用できる。
+
+    launchctl stop homebrew.mxcl.jenkins
+    launchctl start homebrew.mxcl.jenkins
+
