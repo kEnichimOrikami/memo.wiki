@@ -87,3 +87,10 @@
 ## 1/7
 * SAP、業務アプリ用のJavaScript製UIライブラリ「OpenUI5」を公開。レスポンシブ対応でモバイルデバイスにも http://www.publickey1.jp/blog/13/sapjavascriptuiopenui5.html
 * オラクル、モバイル用エンタープライズUIのデザインガイドラインを公開「Oracle Alta User Interface」http://www.publickey1.jp/blog/14/uioracle_alta_user_interface.html
+
+## 1/19
+* 人口減少地図 http://www.nikkei.com/edit/interactive/population2014/map.html#!/city=34.827332061981586,134.176025390625/
+
+* 【全公開】オフショアのイメージが変わる？実際やってみた資料＆見積とって出し http://web-d.navigater.info/cat2/dananrepo.html
+
+  
