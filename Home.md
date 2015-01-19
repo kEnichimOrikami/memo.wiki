@@ -92,5 +92,7 @@
 * 人口減少地図 http://www.nikkei.com/edit/interactive/population2014/map.html#!/city=34.827332061981586,134.176025390625/
 
 * 【全公開】オフショアのイメージが変わる？実際やってみた資料＆見積とって出し http://web-d.navigater.info/cat2/dananrepo.html
+* Smart UI について、だらだらと http://d.hatena.ne.jp/minekoa/20100116/1263657955
+* 【翻訳】開発者の仕事が遅いわけではない！納期が遅れるホントの原因 http://postd.cc/your-developers-arent-slow/
 
   
