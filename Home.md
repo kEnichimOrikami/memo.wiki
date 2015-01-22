@@ -95,4 +95,9 @@
 * Smart UI について、だらだらと http://d.hatena.ne.jp/minekoa/20100116/1263657955
 * 【翻訳】開発者の仕事が遅いわけではない！納期が遅れるホントの原因 http://postd.cc/your-developers-arent-slow/
 
+### 1/22
+* デザインTips: 角丸パネルに角丸パネルを重ねた時、それぞれの角丸をバランスよくデザインする方法 http://coliss.com/articles/build-websites/operation/design/rounded-corners-done-right-by-tutsplus.html
+
+* Oracleビデオ http://education.oracle.com/pls/web_prod-plq-dad/db_pages.getpage?page_id=724&get_params=streamId:21,p_searchWords:DDD,p_pageNumber:1&sc=JPOU14047627MPP003C010
+* http://education.oracle.com/pls/web_prod-plq-dad/db_pages.getpage?page_id=557&get_params=courseId:D88785JP10,showLabTab:Y,ilaU:0,ilaO:0
   
