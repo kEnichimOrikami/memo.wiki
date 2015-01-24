@@ -5,3 +5,8 @@ http://www.visualstudio.com/ja-jp/downloads/download-visual-studio-vs#DownloadFa
 ### CURLインストール
 
 * http://curl.haxx.se/ (64bit)
+
+### Virtual Boxインストール
+
+* http://www.virtualbox.org/
+* VirtualBoxをWindowsにインストールする際、VirtualBox専用のNICドライバがインストールされる影響で一時的にネットワークに繋がらなくなります。通信が発生するアプリケーションを終了させてからインストールしてください。
