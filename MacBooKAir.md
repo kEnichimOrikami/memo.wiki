@@ -175,3 +175,6 @@
     launchctl stop homebrew.mxcl.jenkins
     launchctl start homebrew.mxcl.jenkins
 
+### Firefox(firepathインストール)
+
+    https://addons.mozilla.org/en-US/firefox/addon/FirePath/
