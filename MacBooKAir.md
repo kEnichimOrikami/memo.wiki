@@ -175,6 +175,8 @@
     launchctl stop homebrew.mxcl.jenkins
     launchctl start homebrew.mxcl.jenkins
 
-### Firefox(firepathインストール)
+### Firefoxプラグインインストール
 
-    https://addons.mozilla.org/en-US/firefox/addon/FirePath/
+* firepath
+* Favorites (Selenium IDE) 2.0) -- テストスイートの読み込み・切り替えが簡単にできます。
+* Implicit Wait -- タイミング依存のエラーを減らしてくれる
