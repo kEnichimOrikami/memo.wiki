@@ -185,3 +185,4 @@
 * ScreenShot on Fail -- テスト失敗時の画面キャプチャを保存
 * Test Results -- テストの実行結果をファイルに保存(HTML)
 * Power Debugger -- テストが失敗した瞬間に実行を停止
+* SelBlocks (for Selenium IDE) 2.0.1 -- Selenium IDEでループを使う
