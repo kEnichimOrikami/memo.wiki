@@ -180,3 +180,8 @@
 * firepath
 * Favorites (Selenium IDE) 2.0) -- テストスイートの読み込み・切り替えが簡単にできます。
 * Implicit Wait -- タイミング依存のエラーを減らしてくれる
+** Highlight Elements -- 操作中の画面要素をハイライト
+* File Logging -- テスト実行時のログをファイルに保存
+* ScreenShot on Fail -- テスト失敗時の画面キャプチャを保存
+* Test Results -- テストの実行結果をファイルに保存(HTML)
+* Power Debugger -- テストが失敗した瞬間に実行を停止
